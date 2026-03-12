@@ -1,0 +1,5 @@
+{
+  "name": "HealthLink - Smart Hospital System",
+  "description": "A smart hospital management system with appointment scheduling, vital signs monitoring, and an automated wellness alert engine.",
+  "requestFramePermissions": []
+}
